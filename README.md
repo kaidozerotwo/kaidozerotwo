@@ -14,10 +14,7 @@
 
 `.github` / `profile` / **README**.md
 
-# Welcome!
 
-Currently learning *anything* interesting that comes along.
-All my personal projects *are* and *will be* **free**. 🐧
 
 <br/>
 
